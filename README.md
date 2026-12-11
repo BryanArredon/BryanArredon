@@ -51,7 +51,7 @@ Actualmente estoy profundizando en arquitecturas de software y busco proyectos q
     </td>
     <td align="center" width="50%">
       <strong>DevOps, Infraestructura & Tools</strong><br><br>
-      <img src="https://skillicons.dev/icons?i=docker,cloudflare,debian,arch,postman" height="36" />
+      <img src="https://skillicons.dev/icons?i=docker,cloudflare,debian,arch,postman,githubactions,digitalocean,sonarqube,grafana,prometheus,jenkins,jmeter,jacoco,semgrep" height="36" />
     </td>
   </tr>
 </table>
