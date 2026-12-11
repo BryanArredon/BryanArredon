@@ -33,26 +33,28 @@ Actualmente estoy profundizando en arquitecturas de software y busco proyectos q
 
 ## 🛠️ Herramientas y Tecnologías
 
-<div align="center">
-  <h4>Lenguajes & Runtime</h4>
-  <img src="https://skillicons.dev/icons?i=java,ts,js,r,nodejs" />
-
-  <h4>Frontend & Estilos</h4>
-  <img src="https://skillicons.dev/icons?i=angular,next,html,css,scss" />
-
-  <h4>Backend</h4>
-  <img src="https://skillicons.dev/icons?i=spring" />
-
-  <h4>Bases de Datos & BaaS</h4>
-  <img src="https://skillicons.dev/icons?i=postgres,mongodb,redis,supabase" />
-
-  <h4>DevOps, Infraestructura & OS</h4>
-  <img src="https://skillicons.dev/icons?i=docker,cloudflare,debian,arch" />
-
-  <h4>APIs & Testing</h4>
-  <img src="https://skillicons.dev/icons?i=postman" />
-</div>
-
+<table align="center">
+  <tr>
+    <td align="center" width="50%">
+      <strong>Lenguajes & Backend</strong><br><br>
+      <img src="https://skillicons.dev/icons?i=java,spring,ts,js,nodejs,r" height="36" />
+    </td>
+    <td align="center" width="50%">
+      <strong>Frontend & Estilos</strong><br><br>
+      <img src="https://skillicons.dev/icons?i=angular,next,html,css,scss" height="36" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <strong>Bases de Datos & BaaS</strong><br><br>
+      <img src="https://skillicons.dev/icons?i=postgres,mongodb,redis,supabase" height="36" />
+    </td>
+    <td align="center" width="50%">
+      <strong>DevOps, Infraestructura & Tools</strong><br><br>
+      <img src="https://skillicons.dev/icons?i=docker,cloudflare,debian,arch,postman" height="36" />
+    </td>
+  </tr>
+</table>
 ---
 
  
