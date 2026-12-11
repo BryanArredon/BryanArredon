@@ -33,28 +33,51 @@ Actualmente estoy profundizando en arquitecturas de software y busco proyectos q
 
 ## 🛠️ Herramientas y Tecnologías
 
-<table align="center">
-  <tr>
-    <td align="center" width="50%">
-      <strong>Lenguajes & Backend</strong><br><br>
-      <img src="https://skillicons.dev/icons?i=java,spring,ts,js,nodejs,r" height="36" />
-    </td>
-    <td align="center" width="50%">
-      <strong>Frontend & Estilos</strong><br><br>
-      <img src="https://skillicons.dev/icons?i=angular,next,html,css,scss" height="36" />
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="50%">
-      <strong>Bases de Datos & BaaS</strong><br><br>
-      <img src="https://skillicons.dev/icons?i=postgres,mongodb,redis,supabase" height="36" />
-    </td>
-    <td align="center" width="50%">
-      <strong>DevOps, Infraestructura & Tools</strong><br><br>
-      <img src="https://skillicons.dev/icons?i=docker,cloudflare,debian,arch,postman,githubactions,digitalocean,sonarqube,grafana,prometheus,jenkins,jmeter,jacoco,semgrep" height="36" />
-    </td>
-  </tr>
-</table>
+<p align="left">
+  <strong>Lenguajes & Backend:</strong><br>
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" />
+  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" />
+  <img src="https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white" />
+</p>
+
+<p align="left">
+  <strong>Frontend & Estilos:</strong><br>
+  <img src="https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white" />
+  <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" />
+  <img src="https://img.shields.io/badge/Sass-CC6699?style=flat-square&logo=sass&logoColor=white" />
+</p>
+
+<p align="left">
+  <strong>Bases de Datos & BaaS:</strong><br>
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
+  <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" />
+  <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" />
+  <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white" />
+</p>
+
+<p align="left">
+  <strong>DevOps, Infraestructura & Tools:</strong><br>
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
+  <img src="https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white" />
+  <img src="https://img.shields.io/badge/Debian-A81D33?style=flat-square&logo=debian&logoColor=white" />
+  <img src="https://img.shields.io/badge/Arch_Linux-1793D1?style=flat-square&logo=archlinux&logoColor=white" />
+  <img src="https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" />
+  <img src="https://img.shields.io/badge/DigitalOcean-0080FF?style=flat-square&logo=digitalocean&logoColor=white" />
+  <img src="https://img.shields.io/badge/SonarQube-4E9BCD?style=flat-square&logo=sonarqube&logoColor=white" />
+  <img src="https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white" />
+  <img src="https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white" />
+  <img src="https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white" />
+  <img src="https://img.shields.io/badge/Semgrep-2BDC73?style=flat-square&logo=semgrep&logoColor=black" />
+  <img src="https://img.shields.io/badge/JMeter-D22128?style=flat-square&logo=apachejmeter&logoColor=white" />
+  <img src="https://img.shields.io/badge/JaCoCo-Coverage-orange?style=flat-square" />
+</p>
+
 ---
 
  
