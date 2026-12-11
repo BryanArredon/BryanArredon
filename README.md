@@ -34,12 +34,17 @@ Actualmente estoy profundizando en arquitecturas de software y busco proyectos q
 ## 🛠️ Herramientas y Tecnologías
 
 <div align="center">
-  <div>
-    <img src="https://skillicons.dev/icons?i=java,ts,js,angular,html,css,scss" />
-  </div>
-  <div>
-    <img src="https://skillicons.dev/icons?i=nodejs,spring,mongodb,postman,r,supabase,docker,cloudflare,next,debian,arch,postgres,redis" />
-  </div>
+  <img src="https://skillicons.dev/icons?i=java,ts,js,r,nodejs" />
+
+  <img src="https://skillicons.dev/icons?i=angular,next,html,css,scss" />
+
+  <img src="https://skillicons.dev/icons?i=spring" />
+
+  <img src="https://skillicons.dev/icons?i=postgres,mongodb,redis,supabase" />
+
+  <img src="https://skillicons.dev/icons?i=docker,cloudflare,debian,arch" />
+
+  <img src="https://skillicons.dev/icons?i=postman" />
 </div>
 
 ---
